@@ -7,7 +7,7 @@
   status.md   构建状态报告
 安全阀: 站点总数跌破上一版 80% 时保留上一版不覆盖
 """
-import json, re, sys, time
+import json, re, sys, time, hashlib
 import urllib.request
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) tvbox-mine/1.0"
@@ -15,7 +15,6 @@ UPSTREAMS = [
     ("niubihu1", "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json", 100),
     ("ym-tvbox", "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json", 90),
     ("tvbox-sync", "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json", 80),
-    ("gitee-leirui", "https://gitee.com/leirui0421/tvbox/raw/main/tvbox.json", 70),
 ]
 # 免登降级关键词: 命中则排到尾部(网盘扫码/登录类)
 TAIL_WORDS = ["扫码", "登录", "登入", "阿里云盘", "夸克", "quark", "uc网盘", "网盘4k", "收藏箱"]
@@ -23,14 +22,15 @@ GHPROXY = "https://gh-proxy.org/"
 
 def fetch(url, timeout=30, tries=2):
     last = None
-    for i in range(tries):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.read()
-        except Exception as e:
-            last = e
-            time.sleep(2)
+    for u in [url, GHPROXY + url]:  # 直连失败自动走镜像
+        for i in range(tries):
+            try:
+                req = urllib.request.Request(u, headers={"User-Agent": UA})
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    return r.read()
+            except Exception as e:
+                last = e
+                time.sleep(2)
     print(f"[WARN] fetch fail: {url} -> {last}")
     return None
 
@@ -76,6 +76,8 @@ def main():
     for p in sorted([x for x in pools if x is not base], key=lambda x: -x["prio"]):
         n = 0
         for s in p["sites"]:
+            if not isinstance(s, dict):  # 容错: 跳过非站点条目
+                continue
             sg = sig_of(s)
             if sg in seen: continue
             k = str(s.get("key",""))
