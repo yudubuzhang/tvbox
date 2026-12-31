@@ -1,0 +1,32 @@
+{
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/yudubuzhang/tvbox-mine/main/api.json",
+   "name": "★我的主仓(合并)"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
+   "name": "上游·tvbox"
+  },
+  {
+   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
+   "name": "上游镜像·tvbox"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
+   "name": "上游·ym-tvbox"
+  },
+  {
+   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
+   "name": "上游镜像·ym-tvbox"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
+   "name": "上游·tvbox-sync-config"
+  },
+  {
+   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
+   "name": "上游镜像·tvbox-sync-config"
+  }
+ ]
+}
