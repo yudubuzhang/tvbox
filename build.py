@@ -217,6 +217,14 @@ def main():
         pass
 
     json.dump(main_doc, open("api.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # 精简版: 给 2GB 内存电视(如 TCL 75V6E), 保留 base + 4K站 + 精选综合站 + 夸克组
+    n_base = len(base["doc"].get("sites") or [])
+    lite_sites = (main_sites[:n_base] + buckets[1] + buckets[2]
+                  + buckets[3][:150] + buckets[4] + buckets[5][:10])
+    lite_doc = json.loads(json.dumps(main_doc))
+    lite_doc["sites"] = lite_sites
+    json.dump(lite_doc, open("api_lite.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"[LITE] api_lite.json: {len(lite_sites)} sites (for low-memory TV)")
     json.dump(duocang, open("duocang.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     rows = "\n".join(f"| {p['name']} | ✅ {len(p['sites'])} 站 | prio {p['prio']} |" for p in pools)
     open("status.md", "w", encoding="utf-8").write(
