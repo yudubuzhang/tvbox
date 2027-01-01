@@ -197,9 +197,29 @@ def main():
 
     # 1) 真4K校验 -> 2)+3) 分桶排序与夸克分组
     verified = verify_4k(all_add)
+    # CMS 实测画质白名单 (ffprobe 实测): hd 置顶, low 降权
+    cms_hd, cms_low = set(), set()
+    try:
+        cq = json.load(open("cms_quality.json", encoding="utf-8"))
+        for r in cq:
+            if r.get("verdict") == "hd":
+                cms_hd.add(re.match(r"(https?://[^/]+)", r["api"]).group(1))
+            elif r.get("verdict") == "low":
+                cms_low.add(re.match(r"(https?://[^/]+)", r["api"]).group(1))
+        print(f"[CMS-Q] 实测hd域名 {len(cms_hd)}, low域名 {len(cms_low)}")
+    except Exception as e:
+        print("[CMS-Q] quality data not available:", e)
     buckets = {1: [], 2: [], 3: [], 4: [], 5: []}
     for s in all_add:
         buckets[bucket_of(s, verified)].append(s)
+    # 桶3 内部: 实测hd的CMS站置顶, low殿后
+    def cms_rank(s):
+        a = re.match(r"(https?://[^/]+)", str(s.get("api", "")))
+        dom = a.group(1) if a else ""
+        if dom in cms_hd: return 0
+        if dom in cms_low: return 2
+        return 1
+    buckets[3].sort(key=cms_rank)
     main_sites.extend(buckets[1] + buckets[2] + buckets[3] + buckets[4] + buckets[5])
     print(f"[SORT] 实测真4K免登:{len(buckets[1])} 4K标签免登:{len(buckets[2])} 普通免登:{len(buckets[3])} 夸克网盘:{len(buckets[4])} 其他网盘:{len(buckets[5])}")
 
