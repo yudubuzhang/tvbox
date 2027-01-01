@@ -195,6 +195,17 @@ def main():
             all_add.append(s); n += 1
         print(f"[{p['name']}] merged {n} new sites")
 
+    # 0) Checker 实测白名单 (安卓真机连通性验证): 实测有效置顶, 未通过的降权
+    checker_ok = set()
+    try:
+        ck = json.load(open("checker_result.json", encoding="utf-8-sig"))
+        for s in ck.get("sites", []):
+            if isinstance(s, dict):
+                checker_ok.add((str(s.get("type")), str(s.get("api")), str(s.get("ext", ""))))
+        print(f"[CHECKER] 实测有效站: {len(checker_ok)}")
+    except Exception as e:
+        print("[CHECKER] result not available:", e)
+
     # 1) 真4K校验 -> 2)+3) 分桶排序与夸克分组
     verified = verify_4k(all_add)
     # CMS 实测画质白名单 (ffprobe 实测): hd 置顶, low 降权
@@ -220,7 +231,17 @@ def main():
         if dom in cms_low: return 2
         return 1
     buckets[3].sort(key=cms_rank)
-    main_sites.extend(buckets[1] + buckets[2] + buckets[3] + buckets[4] + buckets[5])
+    # 合并: base(底座) + 各桶按优先级
+    ordered = main_sites + buckets[1] + buckets[2] + buckets[3] + buckets[4] + buckets[5]
+    # Checker 实测重排: 安卓真机验证通过的站置顶, 判死/未测的保守保留在尾部
+    if checker_ok:
+        ok_part = [s for s in ordered
+                   if (str(s.get("type")), str(s.get("api")), str(s.get("ext", ""))) in checker_ok]
+        rest_part = [s for s in ordered
+                     if (str(s.get("type")), str(s.get("api")), str(s.get("ext", ""))) not in checker_ok]
+        ordered = ok_part + rest_part
+        print(f"[CHECKER] 置顶实测可用 {len(ok_part)}, 其后 {len(rest_part)}")
+    main_sites = ordered
     print(f"[SORT] 实测真4K免登:{len(buckets[1])} 4K标签免登:{len(buckets[2])} 普通免登:{len(buckets[3])} 夸克网盘:{len(buckets[4])} 其他网盘:{len(buckets[5])}")
 
     duocang = {"urls": [{"url": "https://raw.githubusercontent.com/yudubuzhang/tvbox/main/api.json", "name": "★我的主仓(合并)"}]}
