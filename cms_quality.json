@@ -1,0 +1,1005 @@
+[
+ {
+  "name": "🐂┃红牛┃采集",
+  "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "影视 • 魔都",
+  "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🐯虎牙┃采集",
+  "api": "https://www.huyaapi.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "西瓜资源",
+  "api": "https://xiguazy.tv/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🌪️┃暴风┃采集",
+  "api": "https://bfzyapi.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🥗┃非凡┃采集",
+  "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🥑┃量子┃采集",
+  "api": "https://cj.lziapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "如意资源",
+  "api": "https://cj.rycjapi.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "❤ikun资源",
+  "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "速博资源",
+  "api": "https://subocaiji.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "❤光速资源",
+  "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+  "verdict": "hd",
+  "width": 1920,
+  "bitrate": 126,
+  "probed": 2
+ },
+ {
+  "name": "速播┃资源",
+  "api": "https://subocj.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "大众影视",
+  "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
+  "verdict": "low",
+  "width": 720,
+  "bitrate": 6,
+  "probed": 2
+ },
+ {
+  "name": "金鹰资源(切)",
+  "api": "http://jinyingzy.com/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "360zy",
+  "api": "https://360zy.com/api.php/provide/vod",
+  "verdict": "hd",
+  "width": 1920,
+  "bitrate": 0,
+  "probed": 2
+ },
+ {
+  "name": "❤新浪资源",
+  "api": "https://api.xinlangapi.com/xinlangapi.php/provide//vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "影视 • 尤酷[直连]",
+  "api": "https://api.ukuapi.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "❤优质资源",
+  "api": "https://api.1080zyku.com/inc/api_mac10.php?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "❤淘片资源",
+  "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+  "verdict": "low",
+  "width": 1280,
+  "bitrate": 25,
+  "probed": 2
+ },
+ {
+  "name": "闪电资源",
+  "api": "https://sdzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "❤百度",
+  "api": "https://api.apibdzy.com/api.php/provide/vod/?",
+  "verdict": "unknown",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0
+ },
+ {
+  "name": "豪华资源",
+  "api": "https://hhzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "光速资源",
+  "api": "https://api.guangsuapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "魔都动漫",
+  "api": "https://www.mdzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "ikun资源",
+  "api": "https://ikunzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "百度资源",
+  "api": "https://api.apibdzy.com/api.php/provide/vod",
+  "verdict": "unknown",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0
+ },
+ {
+  "name": "U酷资源",
+  "api": "https://api.ukuapi88.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "飞速采集",
+  "api": "https://www.feisuzyapi.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "电影天堂",
+  "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "暴风资源",
+  "api": "https://bfzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "索尼资源",
+  "api": "https://suoniapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "极速资源",
+  "api": "https://jszyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "明星MV",
+  "api": "https://mv.wogg.link/mv/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "非凡资源",
+  "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "吉吉资源",
+  "api": "https://caiji.jjzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "虎牙采集",
+  "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+  "verdict": "hd",
+  "width": 1920,
+  "bitrate": 138,
+  "probed": 2
+ },
+ {
+  "name": "爱奇艺资源",
+  "api": "https://iqiyizyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "新浪资源",
+  "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "如意影视",
+  "api": "https://cj.rycjapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "👒┃小胡┃资源┃",
+  "api": "http://c.小胡.icu/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "天涯",
+  "api": "https://tyyszyapi.com/api.php/provide/vod",
+  "verdict": "hd",
+  "width": 1920,
+  "bitrate": 122,
+  "probed": 2
+ },
+ {
+  "name": "🥗┃非凡┃资源",
+  "api": "http://ffzy1.tv/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "金鹰资源",
+  "api": "https://jyzyapi.com/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🦁┃四九┃资源",
+  "api": "https://49zy1.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🐯┃奇虎┃采集",
+  "api": "https://caiji.qhzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "⛱┃可可┃采集",
+  "api": "https://kekezy1.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "巨量资源",
+  "api": "https://api.juliang.live/api/provide/vod",
+  "verdict": "low",
+  "width": 1280,
+  "bitrate": 0,
+  "probed": 1
+ },
+ {
+  "name": "影视 | 天涯",
+  "api": "http://tyyszy.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "影视 | 非凡[直连]",
+  "api": "http://ffzy.tv/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "西瓜资源",
+  "api": "https://caiji.xgzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "♾️┃无尽┃采集",
+  "api": "https://api.wujinapi.com/api.php/provide/vod",
+  "verdict": "unknown",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0
+ },
+ {
+  "name": "影视 | 建安",
+  "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🌪️暴风影音",
+  "api": "https://app.bfzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "️天堂┃采集",
+  "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "量子资源(切)",
+  "api": "http://cj.lziapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "闪电资源(切)",
+  "api": "http://sdzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "百度",
+  "api": "https://api.apibdzy.com/api.php/provide/vod?",
+  "verdict": "unknown",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0
+ },
+ {
+  "name": "🐉┃索尼┃高清",
+  "api": "https://suoniapi.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "影视 • 最大",
+  "api": "https://api.zuidapi.com/api.php/provide/vod",
+  "verdict": "unknown",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0
+ },
+ {
+  "name": "巨量资源2┃刺桐",
+  "api": "https://api.juliang.live/api/provide/vod",
+  "verdict": "low",
+  "width": 1280,
+  "bitrate": 216,
+  "probed": 1
+ },
+ {
+  "name": "🥑┃量子┃资源",
+  "api": "https://lzizy1.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "影视 | 索尼[直连]",
+  "api": "https://suoniapi.com/api.php/provide/vod/at/xml",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "茅台资源┃刺桐",
+  "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/josn",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "影视 | 极速[直连]",
+  "api": "https://jszyapi.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "优质资源┃刺桐",
+  "api": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "豆瓣资源┃刺桐",
+  "api": "https://caiji.dbzy5.com/api.php/provide/vod/at/josn",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "豪华资源┃刺桐",
+  "api": "https://hhzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "360资源┃刺桐",
+  "api": "https://360zy.com/api.php/provide/vod",
+  "verdict": "hd",
+  "width": 1920,
+  "bitrate": 0,
+  "probed": 2
+ },
+ {
+  "name": "猫眼资源┃刺桐",
+  "api": "https://api.maoyanapi.top/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "天堂资源┃刺桐",
+  "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "快车资源┃刺桐",
+  "api": "https://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "卧龙资源┃刺桐",
+  "api": "https://collect.wolongzyw.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "极速资源┃刺桐",
+  "api": "https://jszyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "飘花影院┃刺桐",
+  "api": "http://www.ahjiuman.com/api.php/provide/vod/at/json",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "天翼资源┃刺桐",
+  "api": "https://www.911ysw.top/tianyi.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "虎牙资源┃刺桐",
+  "api": "https://www.huyaapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "飘零影院┃刺桐",
+  "api": "https://p2100.net/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "樱花资源┃刺桐",
+  "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "旺旺短剧┃刺桐",
+  "api": "https://api.wwzy.tv/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "影剧资源┃刺桐",
+  "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "牛牛资源┃刺桐",
+  "api": "https://api.niuniuzy.me/api.php/provide/vod",
+  "verdict": "unknown",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0
+ },
+ {
+  "name": "789资源┃刺桐",
+  "api": "http://www.caiji.cyou/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "金蝉资源┃刺桐",
+  "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "建安资源┃刺桐",
+  "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "速博资源┃刺桐",
+  "api": "https://subocaiji.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🪴木耳┃秒播",
+  "api": "https://json02.heimuer.xyz/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🅱️八九影视",
+  "api": "https://88.180189.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "新浪资源┃刺桐",
+  "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🅱️影图资源",
+  "api": "https://cj.vodimg.top/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "无尽资源",
+  "api": "https://api.wujinapi.net/api.php/provide/vod",
+  "verdict": "unknown",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0
+ },
+ {
+  "name": "🅱️iKun资源",
+  "api": "https://ikzy1.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "丫丫资源┃刺桐",
+  "api": "https://cj.yayazy.net/api.php/provide/vod",
+  "verdict": "unknown",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0
+ },
+ {
+  "name": "🎦360采集",
+  "api": "https://360zy.com/api.php/provide/vod?",
+  "verdict": "hd",
+  "width": 1920,
+  "bitrate": 0,
+  "probed": 2
+ },
+ {
+  "name": "🅱️360资源",
+  "api": "https://360zy.com/api.php/provide/vod",
+  "verdict": "hd",
+  "width": 1920,
+  "bitrate": 0,
+  "probed": 2
+ },
+ {
+  "name": "🅱️爱坤影视",
+  "api": "https://ikunzy.net/api.php/provide/vod?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🅱️快车采集",
+  "api": "https://caiji.kczyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🅱️量子影院",
+  "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🅱️闪电影视",
+  "api": "https://sdzyapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🅱️爱坤影院",
+  "api": "https://ikunzy.net/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "鸭鸭资源┃刺桐",
+  "api": "https://cj.yayazy.net/api.php/provide/vod/?",
+  "verdict": "unknown",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0
+ },
+ {
+  "name": "🅱️非凡影集",
+  "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8",
+  "verdict": "hd",
+  "width": 1920,
+  "bitrate": 0,
+  "probed": 1
+ },
+ {
+  "name": "OK资源┃刺桐",
+  "api": "https://api.okzyw.net/api.php/provide/vod/?",
+  "verdict": "low",
+  "width": 1080,
+  "bitrate": 0,
+  "probed": 2
+ },
+ {
+  "name": "🅱️暴风影音",
+  "api": "https://bfzyapi.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🅱️量子影集",
+  "api": "https://cj.lziapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "旋风[EXO]",
+  "api": "http://appimg.ssxmall.cn/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🌈海外电影(聚)",
+  "api": "https://www.200121.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "最大资源┃刺桐",
+  "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8",
+  "verdict": "low",
+  "width": 1080,
+  "bitrate": 0,
+  "probed": 1
+ },
+ {
+  "name": "🅱️索尼影院",
+  "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🅱️索尼影视",
+  "api": "https://suoniapi.com/api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "🅱️极速资源",
+  "api": "https://jszyapi.com/api.php/provide/vod/from/jsm3u8",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "📺︎┃狮鹫┃1080P",
+  "api": "https://49zyw.com/api.php/provide/vod/?",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "️🅱️极速采集",
+  "api": "https://jszyapi.com/api.php/provide/vod/at/json",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "✅量子┃影视",
+  "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ },
+ {
+  "name": "✅非凡┃影视",
+  "api": "http://cj.ffzyapi.com//api.php/provide/vod",
+  "verdict": "fail",
+  "width": 0,
+  "bitrate": 0,
+  "probed": 0,
+  "fail": "no-url"
+ }
+]
