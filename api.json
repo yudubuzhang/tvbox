@@ -29,20 +29,6 @@
    "changeable": 1
   },
   {
-   "key": "魔方",
-   "name": "幻方 | APP",
-   "type": 3,
-   "api": "csp_AppGet",
-   "searchable": 1,
-   "changeable": 1,
-   "ext": {
-    "url": "https://www.douy32mf.top",
-    "dataKey": "1234567887654321",
-    "dataIv": "1234567887654321"
-   },
-   "quickSearch": 1
-  },
-  {
    "key": "Easy-EmbyJS",
    "name": "简易 | Emby免扫4K",
    "type": 3,
@@ -2286,6 +2272,17 @@
    "quickSearch": 1,
    "filterable": 0,
    "ext": "https://raw.liucn.cc/box/libs/js/武享吧.js"
+  },
+  {
+   "key": "js_a8音乐",
+   "name": "🎸┃奥迪┃音乐",
+   "playerType": 1,
+   "type": 3,
+   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://raw.liucn.cc/box/libs/js/a8音乐.js"
   },
   {
    "key": "wex_WexFengYe4K",

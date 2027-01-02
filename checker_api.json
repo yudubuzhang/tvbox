@@ -26,20 +26,6 @@
    "changeable": 1
   },
   {
-   "key": "魔方",
-   "name": "幻方 | APP",
-   "type": 3,
-   "api": "csp_AppGet",
-   "searchable": 1,
-   "changeable": 1,
-   "ext": {
-    "url": "https://www.douy32mf.top",
-    "dataKey": "1234567887654321",
-    "dataIv": "1234567887654321"
-   },
-   "quickSearch": 1
-  },
-  {
    "key": "Easy-EmbyJS",
    "name": "简易 | Emby免扫4K",
    "type": 3,
@@ -6548,6 +6534,16 @@
    "ext": "http://rzys.xyz"
   },
   {
+   "key": "tvbox443_Auete",
+   "name": "🏝奥特┃直连",
+   "type": 3,
+   "api": "csp_Auete",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": "https://haozhansou.com/"
+  },
+  {
    "key": "tvbox443_贱贱",
    "name": "🐭贱贱┃p2p",
    "type": 3,
@@ -8725,6 +8721,20 @@
    "quickSearch": 1,
    "filterable": 1,
    "changeable": 1
+  },
+  {
+   "key": "魔方",
+   "name": "幻方 | APP",
+   "type": 3,
+   "api": "csp_AppGet",
+   "searchable": 1,
+   "changeable": 1,
+   "ext": {
+    "url": "https://www.douy32mf.top",
+    "dataKey": "1234567887654321",
+    "dataIv": "1234567887654321"
+   },
+   "quickSearch": 1
   },
   {
    "key": "八戒影视",
@@ -22215,16 +22225,6 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "https://www.maolvys.com/"
-  },
-  {
-   "key": "tvbox443_Auete",
-   "name": "🏝奥特┃直连",
-   "type": 3,
-   "api": "csp_Auete",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://haozhansou.com/"
   },
   {
    "key": "迪迪",
