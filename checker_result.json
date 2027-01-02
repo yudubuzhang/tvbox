@@ -25,20 +25,6 @@
             "changeable": 1
         },
         {
-            "key": "魔方",
-            "name": "幻方 | APP",
-            "type": 3,
-            "api": "csp_AppGet",
-            "searchable": 1,
-            "quickSearch": 1,
-            "ext": {
-                "url": "https://www.douy32mf.top",
-                "dataKey": "1234567887654321",
-                "dataIv": "1234567887654321"
-            },
-            "changeable": 1
-        },
-        {
             "key": "Easy-EmbyJS",
             "name": "简易 | Emby免扫4K",
             "type": 3,
@@ -2655,6 +2641,14 @@
             "name": "卧龙资源┃刺桐",
             "type": 1,
             "api": "https://collect.wolongzyw.com/api.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1
+        },
+        {
+            "key": "飘花影院",
+            "name": "飘花影院┃刺桐",
+            "type": 1,
+            "api": "http://www.ahjiuman.com/api.php/provide/vod/at/json",
             "searchable": 1,
             "quickSearch": 1
         },
@@ -7610,12 +7604,14 @@
             "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/alist.json"
         },
         {
-            "key": "飘花影院",
-            "name": "飘花影院┃刺桐",
-            "type": 1,
-            "api": "http://www.ahjiuman.com/api.php/provide/vod/at/json",
+            "key": "tvbox443_Auete",
+            "name": "🏝奥特┃直连",
+            "type": 3,
+            "api": "csp_Auete",
             "searchable": 1,
-            "quickSearch": 1
+            "quickSearch": 1,
+            "ext": "https://haozhansou.com/",
+            "changeable": 1
         }
     ],
     "lives": [
