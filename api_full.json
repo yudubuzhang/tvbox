@@ -264,6 +264,28 @@
    "changeable": 1
   },
   {
+   "key": "csp_slgq",
+   "name": "👑石榴蓝光👑",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/%E7%9F%B3%E6%A6%B4%E9%AB%98%E6%B8%85.json",
+   "changeable": 1
+  },
+  {
+   "key": "csp_菲克",
+   "name": "👑菲克蓝光👑",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/%E8%8F%B2%E5%85%8B.json",
+   "changeable": 1
+  },
+  {
    "key": "🔱｜专线⑭ 🏅",
    "name": "🔱｜专线⑭ 🏅",
    "type": 3,
@@ -1020,6 +1042,15 @@
    "api": "https://api.wujinapi.net/api.php/provide/vod/",
    "searchable": 0,
    "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "seed_ddzy",
+   "name": "DD资源",
+   "type": 1,
+   "api": "https://dd.jzcbed.xyz/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
@@ -3114,6 +3145,27 @@
    "changeable": 0
   },
   {
+   "key": "drpy_js_磁力熊搜索",
+   "name": "搜索 | 磁力熊[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "indexs": 1,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/cilixiong.js",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 1
+  },
+  {
+   "key": "lf_js_search",
+   "name": "搜索 | 路飞[js]",
+   "type": 3,
+   "searchable": 0,
+   "changeable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_search3_min.js"
+  },
+  {
    "key": "drpy_js_荐片",
    "name": "影视 | 荐片[js]",
    "type": 3,
@@ -3123,6 +3175,54 @@
    "changeable": 1,
    "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/荐片.js",
    "timeout": 30
+  },
+  {
+   "key": "lf_js_p2p",
+   "name": "路飞 | 磁力[js]",
+   "type": 3,
+   "searchable": 1,
+   "changeable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_p2p2_min.js",
+   "timeout": 30
+  },
+  {
+   "key": "lf_js_lf_live",
+   "name": "电视 | 直播[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_live_min.js",
+   "style": {
+    "type": "oval"
+   },
+   "searchable": 1,
+   "changeable": 0,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/lf_live.txt"
+  },
+  {
+   "key": "gao_js_豆瓣",
+   "name": "搜索 | 豆瓣[jar]",
+   "type": 3,
+   "api": "csp_Douban",
+   "indexs": 1,
+   "searchable": 0,
+   "changeable": 1,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/json/douban.json"
+  },
+  {
+   "key": "gao_js_配置中心",
+   "name": "配置 | 中心[jar]",
+   "type": 3,
+   "api": "csp_Config",
+   "searchable": 0,
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1.5
+   },
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/token.json"
   },
   {
    "key": "校长影视",
@@ -5795,6 +5895,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/310.js"
+  },
+  {
+   "key": "tmoom_xh_斗鱼直播",
+   "name": "🐟斗鱼直播",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/douyu.js"
   },
   {
    "key": "tmoom_xh_哔哩直播",
@@ -9110,28 +9220,6 @@
    }
   },
   {
-   "key": "csp_slgq",
-   "name": "👑石榴蓝光👑",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/%E7%9F%B3%E6%A6%B4%E9%AB%98%E6%B8%85.json",
-   "changeable": 1
-  },
-  {
-   "key": "csp_菲克",
-   "name": "👑菲克蓝光👑",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/%E8%8F%B2%E5%85%8B.json",
-   "changeable": 1
-  },
-  {
    "key": "乐哥特供-4K动漫",
    "name": "4K┃动漫",
    "type": 3,
@@ -11845,15 +11933,6 @@
    "name": "爱奇艺资源",
    "type": 1,
    "api": "https://iqiyizyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "seed_ddzy",
-   "name": "DD资源",
-   "type": 1,
-   "api": "https://dd.jzcbed.xyz/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -19007,62 +19086,6 @@
    "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/310.js"
   },
   {
-   "key": "drpy_js_磁力熊搜索",
-   "name": "搜索 | 磁力熊[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "indexs": 1,
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/cilixiong.js",
-   "searchable": 0,
-   "quickSearch": 0,
-   "changeable": 1
-  },
-  {
-   "key": "lf_js_search",
-   "name": "搜索 | 路飞[js]",
-   "type": 3,
-   "searchable": 0,
-   "changeable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_search3_min.js"
-  },
-  {
-   "key": "lf_js_p2p",
-   "name": "路飞 | 磁力[js]",
-   "type": 3,
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_p2p2_min.js",
-   "timeout": 30
-  },
-  {
-   "key": "lf_js_lf_live",
-   "name": "电视 | 直播[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_live_min.js",
-   "style": {
-    "type": "oval"
-   },
-   "searchable": 1,
-   "changeable": 0,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/lf_live.txt"
-  },
-  {
-   "key": "gao_js_豆瓣",
-   "name": "搜索 | 豆瓣[jar]",
-   "type": 3,
-   "api": "csp_Douban",
-   "indexs": 1,
-   "searchable": 0,
-   "changeable": 1,
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/json/douban.json"
-  },
-  {
    "key": "TGYunPanLocal",
    "name": "搜索 | TG[jar]",
    "type": 3,
@@ -19091,19 +19114,6 @@
     "type": "rect",
     "ratio": 1.77
    }
-  },
-  {
-   "key": "gao_js_配置中心",
-   "name": "配置 | 中心[jar]",
-   "type": 3,
-   "api": "csp_Config",
-   "searchable": 0,
-   "changeable": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 1.5
-   },
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/token.json"
   },
   {
    "key": "gao_js_酷狗",
@@ -20973,16 +20983,6 @@
     "分类url": "https://www.dsxysproo.com/dqvodshow/{cateId}-{area}--{class}-----{catePg}---{year}.html",
     "分类": "电视剧$2#电影$1#动漫$4#综艺$3"
    }
-  },
-  {
-   "key": "tmoom_xh_斗鱼直播",
-   "name": "🐟斗鱼直播",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1,
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/douyu.js"
   },
   {
    "key": "fish_Douban",

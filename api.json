@@ -264,6 +264,28 @@
    "changeable": 1
   },
   {
+   "key": "csp_slgq",
+   "name": "👑石榴蓝光👑",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/%E7%9F%B3%E6%A6%B4%E9%AB%98%E6%B8%85.json",
+   "changeable": 1
+  },
+  {
+   "key": "csp_菲克",
+   "name": "👑菲克蓝光👑",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/%E8%8F%B2%E5%85%8B.json",
+   "changeable": 1
+  },
+  {
    "key": "🔱｜专线⑭ 🏅",
    "name": "🔱｜专线⑭ 🏅",
    "type": 3,
@@ -1020,6 +1042,15 @@
    "api": "https://api.wujinapi.net/api.php/provide/vod/",
    "searchable": 0,
    "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "seed_ddzy",
+   "name": "DD资源",
+   "type": 1,
+   "api": "https://dd.jzcbed.xyz/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
@@ -2255,38 +2286,6 @@
    "quickSearch": 1,
    "filterable": 0,
    "ext": "https://raw.liucn.cc/box/libs/js/武享吧.js"
-  },
-  {
-   "key": "js_a8音乐",
-   "name": "🎸┃奥迪┃音乐",
-   "playerType": 1,
-   "type": 3,
-   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://raw.liucn.cc/box/libs/js/a8音乐.js"
-  },
-  {
-   "key": "csp_短剧",
-   "name": "🎧刷刷｜短剧",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1,
-   "jar": "https://raw.liucn.cc/box/libs/jar/HCCX.jar",
-   "ext": "https://raw.liucn.cc/box/libs/hccx/短剧网.json"
-  },
-  {
-   "key": "csp_聚短视频",
-   "name": "📽️聚短┃视频",
-   "type": 3,
-   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
-   "ext": "https://raw.liucn.cc/box/libs/js/短视频.js",
-   "searchable": 0,
-   "quickSearch": 0,
-   "changeable": 0
   },
   {
    "key": "wex_WexFengYe4K",
