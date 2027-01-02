@@ -261,11 +261,17 @@ def main():
     n_base = len(base["doc"].get("sites") or [])
     lite_sites = (main_sites[:n_base] + buckets[1] + buckets[2]
                   + buckets[3][:150] + buckets[4] + buckets[5][:10])
+    main_doc["sites"] = main_sites
     lite_doc = json.loads(json.dumps(main_doc))
     lite_doc["sites"] = lite_sites
     json.dump(lite_doc, open("api.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(main_doc, open("api_full.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"[LITE] api.json: {len(lite_sites)} sites | [FULL] api_full.json: {len(main_sites)} sites")
+    # Checker 兼容版: 去掉解析器不支持的 4 个顶层字段, 供模拟器端真机检测使用
+    CHECKER_DROP = ("doh", "wallpaper", "logo", "danmaku")
+    checker_doc = {k: v for k, v in main_doc.items() if k not in CHECKER_DROP}
+    checker_doc["sites"] = main_sites
+    json.dump(checker_doc, open("checker_api.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"[LITE] api.json: {len(lite_sites)} sites | [FULL] api_full.json: {len(main_sites)} sites | [CHECKER] {len(checker_doc['sites'])} sites")
     json.dump(duocang, open("duocang.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     rows = "\n".join(f"| {p['name']} | ✅ {len(p['sites'])} 站 | prio {p['prio']} |" for p in pools)
     open("status.md", "w", encoding="utf-8").write(
