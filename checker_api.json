@@ -2955,6 +2955,15 @@
    "quickSearch": 1
   },
   {
+   "key": "飘花影院",
+   "name": "飘花影院┃刺桐",
+   "type": 1,
+   "api": "http://www.ahjiuman.com/api.php/provide/vod/at/json",
+   "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
+   "searchable": 1,
+   "quickSearch": 1
+  },
+  {
    "key": "飘零影院",
    "name": "飘零影院┃刺桐",
    "type": 1,
@@ -18993,15 +19002,6 @@
    "type": 4,
    "jar": "https://coss.yupoo.com/upchat/2025-09-25/1758799916045.jpg;md5;e0739e1404018d77ae4e039bf44094d7",
    "api": "https://catbox.n13.club/t9/xingzhige.php"
-  },
-  {
-   "key": "飘花影院",
-   "name": "飘花影院┃刺桐",
-   "type": 1,
-   "api": "http://www.ahjiuman.com/api.php/provide/vod/at/json",
-   "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
-   "searchable": 1,
-   "quickSearch": 1
   },
   {
    "key": "天翼资源",
