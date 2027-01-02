@@ -7608,6 +7608,14 @@
             "type": 3,
             "api": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/alist.min.js",
             "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/alist.json"
+        },
+        {
+            "key": "飘花影院",
+            "name": "飘花影院┃刺桐",
+            "type": 1,
+            "api": "http://www.ahjiuman.com/api.php/provide/vod/at/json",
+            "searchable": 1,
+            "quickSearch": 1
         }
     ],
     "lives": [
